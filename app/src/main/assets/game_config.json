@@ -1,0 +1,135 @@
+{
+  "title": "Streets of Rage 3",
+  "show_selector": true,
+  "show_cheats": true,
+  "characters": [
+    {
+      "id": "axel",
+      "name": "AXEL",
+      "state": ""
+    },
+    {
+      "id": "blaze",
+      "name": "BLAZE",
+      "state": ""
+    },
+    {
+      "id": "skate",
+      "name": "SKATE",
+      "state": ""
+    },
+    {
+      "id": "zan",
+      "name": "ZAN",
+      "state": ""
+    },
+    {
+      "id": "roo",
+      "name": "ROO",
+      "state": ""
+    },
+    {
+      "id": "shiva",
+      "name": "SHIVA",
+      "state": ""
+    },
+    {
+      "id": "ash",
+      "name": "ASH",
+      "state": ""
+    }
+  ],
+  "stages": [
+    {
+      "id": 1,
+      "name": "المرحلة 1",
+      "state": ""
+    },
+    {
+      "id": 2,
+      "name": "المرحلة 2",
+      "state": ""
+    },
+    {
+      "id": 3,
+      "name": "المرحلة 3",
+      "state": ""
+    },
+    {
+      "id": 4,
+      "name": "المرحلة 4",
+      "state": ""
+    },
+    {
+      "id": 5,
+      "name": "المرحلة 5",
+      "state": ""
+    },
+    {
+      "id": 6,
+      "name": "المرحلة 6",
+      "state": ""
+    },
+    {
+      "id": 7,
+      "name": "المرحلة 7",
+      "state": ""
+    }
+  ],
+  "cheats": [
+    {
+      "name": "طاقة لا نهائية",
+      "code": "FFDF6C:0034"
+    },
+    {
+      "name": "الأعداء لا يضرونك",
+      "code": "FFDF5C:0006"
+    },
+    {
+      "name": "حيوات لا تنتهي (x9)",
+      "code": "FFDF8A:0009"
+    },
+    {
+      "name": "استمرار لا نهائي",
+      "code": "FFDFA0:000A"
+    },
+    {
+      "name": "قوة خاصة لا تنتهي",
+      "code": "FFF616:0080"
+    },
+    {
+      "name": "العب بـ Axel",
+      "code": "FFDF0C:0006"
+    },
+    {
+      "name": "العب بـ Blaze",
+      "code": "FFDF0C:0008"
+    },
+    {
+      "name": "العب بـ Skate",
+      "code": "FFDF0C:000A"
+    },
+    {
+      "name": "العب بـ Zan",
+      "code": "FFDF0C:0004"
+    },
+    {
+      "name": "العب بـ Ash",
+      "code": "FFDF0C:0000"
+    },
+    {
+      "name": "العب بـ Shiva",
+      "code": "FFDF0C:0002"
+    },
+    {
+      "name": "العب بـ Roo (الكنغر)",
+      "code": "FFDF0C:000C"
+    }
+  ],
+  "ram_offsets": {
+    "char_id": "0xDF0C",
+    "p1_lives": "0xDF8A",
+    "p1_health": "0xDF6C",
+    "p1_special": "0xF616"
+  }
+}

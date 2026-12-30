@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- شاشة عرض اللعبة -->
+    <SurfaceView
+        android:id="@+id/gameSurface"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+    <!-- حاوية الأسهم (تعمل بالسحب المستمر) -->
+    <RelativeLayout
+        android:id="@+id/dpadContainer"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_gravity="bottom|start"
+        android:layout_margin="16dp">
+
+        <Button
+            android:id="@+id/btnUp"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_centerHorizontal="true"
+            android:layout_alignParentTop="true"
+            android:text="▲"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#80333333"
+            android:clickable="false"
+            android:focusable="false" />
+
+        <Button
+            android:id="@+id/btnDown"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_centerHorizontal="true"
+            android:layout_alignParentBottom="true"
+            android:text="▼"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#80333333"
+            android:clickable="false"
+            android:focusable="false" />
+
+        <Button
+            android:id="@+id/btnLeft"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:text="◀"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#80333333"
+            android:clickable="false"
+            android:focusable="false" />
+
+        <Button
+            android:id="@+id/btnRight"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:text="▶"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#80333333"
+            android:clickable="false"
+            android:focusable="false" />
+
+</RelativeLayout>
+
+    <!-- أزرار الأكشن على اليمين (X, Y, Z فوق A, B, C) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:orientation="vertical"
+        android:gravity="end">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/btnX"
+                android:layout_width="52dp"
+                android:layout_height="46dp"
+                android:layout_marginEnd="8dp"
+                android:text="X"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#804A148C" />
+
+            <Button
+                android:id="@+id/btnY"
+                android:layout_width="52dp"
+                android:layout_height="46dp"
+                android:layout_marginEnd="8dp"
+                android:text="Y"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#80006064" />
+
+            <Button
+                android:id="@+id/btnZ"
+                android:layout_width="52dp"
+                android:layout_height="46dp"
+                android:text="Z"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#80E65100" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnA"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_marginEnd="8dp"
+                android:text="A"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#80B71C1C" />
+
+            <Button
+                android:id="@+id/btnB"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_marginEnd="8dp"
+                android:text="B"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#801B5E20" />
+
+            <Button
+                android:id="@+id/btnC"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:text="C"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#800D47A1" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- الشريط العلوي: زر الغش ⚡ + MODE + START + القائمة -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_margin="12dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnCheat"
+            android:layout_width="44dp"
+            android:layout_height="38dp"
+            android:layout_marginEnd="8dp"
+            android:text="⚡"
+            android:textSize="13sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#806A1B9A" />
+
+        <Button
+            android:id="@+id/btnMode"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:layout_marginEnd="8dp"
+            android:text="MODE"
+            android:textSize="11sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#80555555" />
+
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:layout_marginEnd="8dp"
+            android:text="START"
+            android:textSize="11sp"
+            android:textColor="#000000"
+            android:backgroundTint="#CCF5C518" />
+
+        <Button
+            android:id="@+id/btnMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:text="القائمة"
+            android:textSize="11sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#80333333" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnDash"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:text="🏃"
+        android:textSize="22sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/bg_dash_btn"
+        android:layout_gravity="bottom|end"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="200dp"
+        android:layout_marginBottom="20dp"
+        android:alpha="0.88" />
+
+    <LinearLayout
+        android:id="@+id/layoutEditorBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="top|start"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp">
+
+        <Button
+            android:id="@+id/btnEditLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="ضبط الأزرار"
+            android:textSize="11sp"
+            android:textColor="#FFFFFF"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:background="#880B1020"
+            android:alpha="0.90" />
+
+        <Button
+            android:id="@+id/btnResetLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_marginTop="4dp"
+            android:text="إعادة الافتراضي"
+            android:textSize="10sp"
+            android:textColor="#FFCDD2"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:background="#88B71C1C"
+            android:alpha="0.88" />
+    
+        <Button
+            android:id="@+id/btnFastForward"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_marginTop="4dp"
+            android:text="⏩ تسريع"
+            android:textSize="11sp"
+            android:textColor="#FFFFFF"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:background="#88161E35"
+            android:alpha="0.90" />
+    </LinearLayout>
+
+</FrameLayout>

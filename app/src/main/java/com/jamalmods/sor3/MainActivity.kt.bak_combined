@@ -1,0 +1,108 @@
+package com.jamalmods.sor3
+
+import android.content.Intent
+import android.app.AlertDialog
+import android.widget.CheckBox
+import android.widget.LinearLayout
+import android.widget.ScrollView
+import org.json.JSONObject
+import android.os.Bundle
+import android.widget.Button
+import android.widget.Toast
+import androidx.appcompat.app.AppCompatActivity
+
+class MainActivity : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        val btnResume = findViewById<Button>(R.id.btnResume)
+        val btnNewGame = findViewById<Button>(R.id.btnNewGame)
+        val btnStages = findViewById<Button>(R.id.btnStages)
+        val btnCharacters = findViewById<Button>(R.id.btnCharacters)
+        val btnCheats = findViewById<Button>(R.id.btnCheats)
+        val btnSave = findViewById<Button>(R.id.btnSave)
+        val btnExit = findViewById<Button>(R.id.btnExit)
+
+        btnResume.setOnClickListener {
+            startActivity(Intent(this, GameActivity::class.java))
+        }
+
+        btnNewGame.setOnClickListener {
+            startActivity(Intent(this, GameActivity::class.java))
+        }
+
+        btnStages.setOnClickListener {
+            val i = android.content.Intent(this, GameActivity::class.java); i.putExtra("auto_stage_combo", true); startActivity(i)
+        }
+
+        btnCharacters.setOnClickListener {
+            val i = android.content.Intent(this, GameActivity::class.java); i.putExtra("auto_stage_combo", true); startActivity(i)
+        }
+
+        btnCheats.setOnClickListener {
+            showMainCheatsDialog()
+        }
+
+        btnSave.setOnClickListener {
+            val i = android.content.Intent(this, GameActivity::class.java); i.putExtra("auto_stage_combo", true); startActivity(i)
+        }
+
+        btnExit.setOnClickListener {
+            finishAffinity()
+        }
+    }
+
+    private fun showMainCheatsDialog() {
+        try {
+            val raw = assets.open("game_config.json").bufferedReader().use { it.readText() }
+            val arr = JSONObject(raw).getJSONArray("cheats")
+            val prefs = getSharedPreferences("jamal_saved_cheats", MODE_PRIVATE)
+            val container = LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                setPadding(36, 20, 36, 20)
+            }
+            for (i in 0 until arr.length()) {
+                val name = arr.getJSONObject(i).getString("name")
+                val cb = CheckBox(this).apply {
+                    text = name
+                    textSize = 15f
+                    setTextColor(0xFFFFFFFF.toInt())
+                    isChecked = prefs.getBoolean("cheat_$i", false)
+                    setPadding(12, 14, 12, 14)
+                    setOnCheckedChangeListener { _, checked ->
+                        prefs.edit().putBoolean("cheat_$i", checked).apply()
+                    }
+                }
+                container.addView(cb)
+            }
+            val scroll = ScrollView(this).apply { addView(container) }
+            AlertDialog.Builder(this)
+                .setTitle("تفعيل أكواد الغش والشخصيات (${arr.length()})")
+                .setView(scroll)
+                .setPositiveButton("حفظ", null)
+                .show()
+        } catch (e: Exception) {
+            android.widget.Toast.makeText(this, "تعذر قراءة الأكواد", android.widget.Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    private fun launchResumeOrWarn() {
+        val save1 = java.io.File(filesDir, "slot0.state")
+        val save2 = java.io.File(filesDir, "auto.state")
+        val save3 = java.io.File(filesDir, "save.state")
+        val save4 = java.io.File(filesDir, "autosave.state")
+            if (save1.exists() || save2.exists() || save3.exists() || save4.exists()) {
+            val intent = android.content.Intent(this, GameActivity::class.java)
+            intent.putExtra("resume", true)
+            intent.putExtra("load_state", true)
+            startActivity(intent)
+        } else {
+            val t = android.widget.Toast.makeText(this, "لا يوجد حفظ قديم أو حالي", android.widget.Toast.LENGTH_SHORT)
+            t.setGravity(android.view.Gravity.CENTER, 0, 0)
+            t.show()
+        }
+    }
+
+}

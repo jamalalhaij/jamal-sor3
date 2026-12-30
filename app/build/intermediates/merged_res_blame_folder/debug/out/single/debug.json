@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/drawable_cover.webp.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/drawable/cover.webp"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/drawable-nodpi_ic_launcher_fg.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/drawable-nodpi/ic_launcher_fg.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/drawable_bg_modern_main.xml.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/drawable/bg_modern_main.xml"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/layout_activity_game.xml.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/layout/activity_game.xml"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/drawable_bg_dash_btn.xml.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/drawable/bg_dash_btn.xml"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/layout_activity_selector.xml.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/layout/activity_selector.xml"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.jamalmods.sor3.app-merged_res-31:/drawable_btn_modern_glow.xml.flat",
+        "source": "com.jamalmods.sor3.app-main-33:/drawable/btn_modern_glow.xml"
+    }
+]

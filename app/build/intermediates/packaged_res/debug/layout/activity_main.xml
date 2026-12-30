@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_modern_main"
+    android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="28dp" android:paddingBottom="18dp"
+    android:weightSum="2">
+
+    <!-- الجهة اليسرى: صورة غلاف اللعبة -->
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:paddingEnd="16dp">
+
+        <ImageView
+            android:id="@+id/imgCover"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:src="@drawable/cover"
+            android:contentDescription="Streets of Rage 3" />
+
+        
+
+    </FrameLayout>
+
+    <!-- الجهة اليمنى: العنوان والأزرار -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="STREETS OF RAGE 3"
+            android:textColor="#FFFFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="4dp" />
+
+        
+
+        <Button
+            android:id="@+id/btnResume"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="استئناف اللعب"
+            android:textColor="#FFFFFFFF"
+            
+            android:layout_marginBottom="6dp" 
+            android:background="@drawable/btn_modern_glow" />
+
+        <Button
+            android:id="@+id/btnNewGame"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="لعبة جديدة"
+            android:textColor="#FFFFFFFF"
+            
+            android:layout_marginBottom="6dp" 
+            android:background="@drawable/btn_modern_glow" />
+
+        <Button
+            android:id="@+id/btnStages"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="المراحل"
+            android:textColor="#FFFFFFFF"
+            
+            android:layout_marginBottom="6dp" 
+            android:background="@drawable/btn_modern_glow" />
+
+        <Button
+            android:id="@+id/btnCharacters"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="الشخصيات"
+            android:textColor="#FFFFFFFF"
+            
+            android:layout_marginBottom="6dp" 
+            android:visibility="gone" 
+            android:background="@drawable/btn_modern_glow" />
+
+        <Button
+            android:id="@+id/btnCheats"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="أكواد الغش"
+            android:textColor="#FFFFFFFF"
+            
+            android:layout_marginBottom="6dp" 
+            android:background="@drawable/btn_modern_glow" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="الحفظ"
+            android:textColor="#FFFFFFFF"
+            
+            android:layout_marginBottom="6dp" 
+            android:background="@drawable/btn_modern_glow" />
+
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="خروج"
+            android:textColor="#FFFFFFFF"
+             
+            android:background="@drawable/btn_modern_glow" />
+
+    </LinearLayout>
+</LinearLayout>
